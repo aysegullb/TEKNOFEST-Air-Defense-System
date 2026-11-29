@@ -7,23 +7,23 @@
 
 This project was developed as part of the TEKNOFEST 2026 Çelik Kubbe Air Defense Systems Competition.
 
-The project involved the mechanical design and CAD modeling of components for an air defense system.
+The project involved mechanical design activities and CAD modeling using SolidWorks.
 
-My contribution focused on 3D CAD modeling and mechanical assembly using SolidWorks.
+My contribution focused on 3D CAD modeling and mechanical assembly, including the design and integration of mechanical components.
 
 ## 2. My Contribution
 
-My responsibilities in the project included:
+My primary responsibilities in the project included:
 
-- 3D modeling of mechanical components using SolidWorks.
-- Designing and modeling mechanical parts.
-- Creating mechanical assemblies.
-- Integrating individual components into the overall assembly.
-- Preparing CAD models and visual documentation.
+- 3D CAD modeling using SolidWorks.
+- Mechanical component modeling.
+- Mechanical assembly design.
+- Integration of individual components into the overall assembly.
+- Preparation of CAD models and visual documentation.
 
 ## 3. Mechanical Design
 
-The project includes the CAD modeling and assembly of various mechanical components.
+The project includes the modeling and assembly of various mechanical components.
 
 The documented design work includes:
 
@@ -34,31 +34,31 @@ The documented design work includes:
 
 ## 4. Project Gallery
 
-The following images show different views of the mechanical design and assembly.
+The following images present different views of the mechanical design and assembly.
 
 ### 4.1 Assembly Overview
 
-![Assembly Overview](Images/photo-1.png)
+![Assembly Overview](Images/photo-1.jpeg)
 
 ### 4.2 Mechanical Assembly
 
-![Mechanical Assembly](Images/photo-2.png)
+![Mechanical Assembly](Images/photo-2.jpeg)
 
 ### 4.3 Isometric View
 
-![Isometric View](Images/photo-3.png)
+![Isometric View](Images/photo-3.jpeg)
 
 ### 4.4 Front View
 
-![Front View](Images/photo-4.png)
+![Front View](Images/photo-4.jpeg)
 
 ### 4.5 Component View
 
-![Component View](Images/photo-5.png)
+![Component View](Images/photo-5.jpeg)
 
 ### 4.6 Additional Design View
 
-![Additional Design View](Images/photo-6.png)
+![Additional Design View](Images/photo-6.jpeg)
 
 ## 5. Software and Tools
 
@@ -70,7 +70,7 @@ The following images show different views of the mechanical design and assembly.
 
 | Category | Details |
 |---|---|
-| Project | Air Defense Systems |
+| Project Name | Air Defense Systems |
 | Competition | TEKNOFEST 2026 |
 | Competition Category | Çelik Kubbe |
 | My Role | CAD Modeling and Mechanical Assembly |
@@ -84,12 +84,13 @@ The following images show different views of the mechanical design and assembly.
 - Assembly Modeling
 - Component Integration
 - SolidWorks
+- Engineering Collaboration
 
 ## 8. Disclaimer
 
 This repository presents selected educational and portfolio materials related to my engineering contribution to the project.
 
-Only materials authorized for public sharing are included. Confidential or competition-restricted technical information is excluded.
+Only materials authorized for public sharing are included. Confidential or competition-restricted technical information is intentionally excluded.
 
 ---
 
